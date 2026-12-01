@@ -31,6 +31,36 @@ export const projects: Project[] = [
     id: 1,
     category: "Full Stack",
 
+    title: "AulaBase - Sistema SaaS para Gestión de Institutos Educativos",
+
+    description:
+      "Plataforma SaaS Multitenant para la gestión de institutos educativos. Permite administrar cursos, estudiantes, profesores y pagos mediante una arquitectura full stack con Next.js, PostgreSQL y Prisma ORM.",
+
+    technologies: [
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Next.js",
+      "Prisma ORM",
+      "Tailwind CSS",
+      "Clerk",
+      "Sequelize",
+      "Zustand",
+      "React Hook Form",
+    ],
+
+    github: "https://github.com/Juan-prog-2022/institutos-saas",
+
+    demo: "https://institutos-saas.vercel.app",
+
+    image: "/screenshots/aulabase-saas-institutos.png",
+
+    featured: true,
+  },
+  {
+    id: 2,
+    category: "Full Stack",
+
     title: "City Connect Pro",
 
     description:
@@ -62,13 +92,13 @@ export const projects: Project[] = [
   },
 
   {
-    id: 2,
+    id: 3,
     category: "Full Stack",
 
-    title: "PetCare System",
+    title: "PetCare System - Gestión para Vetrinarias y PetShops",
 
     description:
-      "Sistema de gestión para veterinarias que permite administrar productos, servicios, clientes y turnos mediante una arquitectura full stack con Spring Boot y React.",
+      "Sistema de gestión para veterinarias que permite administrar productos, servicios, clientes y turnos mediante una arquitectura full stack con Spring Boot y React. Persistencia de datos y arquitectura cliente-servidor.",
 
     technologies: [
       "Java",
@@ -78,8 +108,7 @@ export const projects: Project[] = [
       "React",
       "TypeScript",
       "Docker",
-      "JPA",
-      "Hibernate",
+      "JPA"
     ],
 
     github: "https://github.com/Juan-prog-2022/pet-care-system-front",
@@ -97,60 +126,33 @@ export const projects: Project[] = [
   },
 
   {
-    id: 3,
-    category: "Backend",
-
-    title: "Microservices Platform",
-
-    description:
-      "Arquitectura basada en microservicios utilizando Spring Cloud. Incluye API Gateway, Config Server, Service Discovery y comunicación entre servicios para aplicaciones distribuidas.",
-
-    technologies: [
-      "Java",
-      "Spring Boot",
-      "Spring Cloud",
-      "Microservices",
-      "API Gateway",
-      "Config Server",
-      "PostgreSQL",
-      "Docker",
-    ],
-
-    github: "https://github.com/Juan-prog-2022/microservices-platform",
-
-    swagger:
-      "https://microservices-platform.onrender.com/swagger-ui/index.html",
-
-    image: "/screenshots/microservices-platform.jpg",
-
-    featured: true,
-
-    notes: "Proyecto orientado a arquitectura backend y sistemas distribuidos.",
-  },
-
-  {
     id: 4,
     category: "PERN Stack",
 
-    title: "InventoryHub",
+    title: "Buscador de Bebidas con IA",
 
     description:
-      "Sistema de gestión de inventario y productos desarrollado con PostgreSQL, Express, React y Node.js. Permite administrar stock, categorías y operaciones CRUD completas.",
+      "App Full Stack con Stack PERN para bares y restaurantes que permite buscar y gestionar bebidas utilizando inteligencia artificial. Cuenta con autenticación JWT, base de datos PostgreSQL y recomendaciones inteligentes.",
 
     technologies: [
+      "React",
+      "TypeScript",
       "PostgreSQL",
       "Express",
-      "React",
       "Node.js",
-      "TypeScript",
+      "Tailwind CSS",
       "JWT",
+      "Sequelize",
+      "Groq IA",
+      "Zustand",
+      "React Hook Form",
     ],
 
-    github: "https://github.com/Juan-prog-2022/inventoryhub",
+    github: "https://github.com/Juan-prog-2022/buscador-de-bebidas-con-IA",
 
-    demo: "https://inventoryhub.vercel.app",
+    demo: "https://buscador-de-bebidas-con-ia.vercel.app",
 
-    image: "/screenshots/inventoryhub.jpg",
+    image: "/screenshots/sabores-con-IA.png",
 
     featured: true,
   },
@@ -185,32 +187,62 @@ export const projects: Project[] = [
     image: "/screenshots/uptask.jpg",
   },
 
-  {
+   {
     id: 6,
-    category: "PERN Stack",
+    category: "Backend",
 
-    title: "Buscador de Bebidas con IA",
+    title: "Microservices Platform",
 
     description:
-      "App Full Stack con Stack PERN para bares y restaurantes que permite buscar y gestionar bebidas utilizando inteligencia artificial. Cuenta con autenticación JWT, base de datos PostgreSQL con Sequelize y una interfaz moderna con React y Tailwind CSS.",
+      "Arquitectura basada en microservicios utilizando Spring Cloud. Incluye API Gateway, Config Server, Service Discovery y comunicación entre servicios para aplicaciones distribuidas.",
 
     technologies: [
-      "React",
-      "TypeScript",
+      "Java",
+      "Spring Boot",
+      "Spring Cloud",
+      "Microservices",
+      "API Gateway",
+      "Config Server",
       "PostgreSQL",
-      "Express",
-      "Node.js",
-      "Tailwind CSS",
-      "JWT",
-      "Sequelize",
-      "Zustand",
-      "React Hook Form",
+      "Docker",
     ],
 
-    github: "https://github.com/Juan-prog-2022/buscador-de-bebidas-con-IA",
+    github: "https://github.com/Juan-prog-2022/microservices-platform",
 
-    demo: "https://buscador-de-bebidas-con-ia.vercel.app",
+    swagger:
+      "https://microservices-platform.onrender.com/swagger-ui/index.html",
 
-    image: "/screenshots/sabores-con-IA.png",
+    image: "/screenshots/microservices-platform.jpg",
+
+    featured: false,
+
+    notes: "Proyecto orientado a arquitectura backend y sistemas distribuidos.",
   },
+
+  {
+    id: 7,
+    category: "PERN Stack",
+
+    title: "InventoryHub",
+
+    description:
+      "Sistema de gestión de inventario y productos desarrollado con PostgreSQL, Express, React y Node.js. Permite administrar stock, categorías y operaciones CRUD completas.",
+
+    technologies: [
+      "PostgreSQL",
+      "Express",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "JWT",
+    ],
+
+    github: "https://github.com/Juan-prog-2022/inventoryhub",
+
+    demo: "https://inventoryhub.vercel.app",
+
+    image: "/screenshots/inventoryhub.jpg",
+
+    featured: false,
+  }
 ];
